@@ -1,0 +1,38 @@
+/vendor/
+/node_modules/
+/public/hot
+/public/storage
+/storage/*.key
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+.env
+.env.backup
+.env.production
+.phpunit.cache
+/.phpunit.result.cache
+/npm-debug.log
+/yarn-error.log
+
+# Laravel 11 specific
+/bootstrap/cache/*.php
+
+# IDEs
+.idea/
+.vscode/
+.DS_Store
+
+# Python & Graph/Statement Engines
+graph-engine/venv/
+graph-engine/.venv/
+graph-engine/__pycache__/
+graph-engine/.env
+statement-engine/venv/
+statement-engine/.venv/
+statement-engine/__pycache__/
+statement-engine/.env
+
+# Docker
+docker-compose.override.yml
+*.log
